@@ -59,6 +59,3 @@ Public
 - Keep .env private (never commit).
 - Use .env.example as a template.
 - Replace JWT_SECRET with a long random string.
-
-4. Run server -> npm run dev
-5. 
